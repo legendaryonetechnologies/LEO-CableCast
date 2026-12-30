@@ -1,0 +1,23 @@
+{
+  "name": "LEO CableCast",
+  "short_name": "CableCast",
+  "description": "Cable TV operator subscriber packages, channel records, set-top box inventory and renewals demo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#16171d",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
